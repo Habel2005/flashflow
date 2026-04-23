@@ -3,6 +3,7 @@ import { FlashcardProvider } from "@/context/FlashcardContext";
 import { Header } from "@/components/Header";
 import { Toaster } from "@/components/ui/toaster";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -36,6 +37,7 @@ export default function RootLayout({
             <Header />
             <main className="flex-grow">{children}</main>
             <Toaster />
+            <Analytics />
           </FlashcardProvider>
         </ThemeProvider>
       </body>
