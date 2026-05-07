@@ -7,7 +7,7 @@ npm install
 npm run build
 npm start
 ```
-run the above commands to run
+run the above commands to run..
 
 
 
